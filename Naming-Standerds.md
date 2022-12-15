@@ -7,5 +7,5 @@
 - **the activity is repeated by different people rule** - LTL_Attr_Val_Diff_Persons
 
 ## LTL Rules - Combiners
-- **and** - AND
-- **or** - OR
+- **and** - LTL_And
+- **or** - LTL_Or
