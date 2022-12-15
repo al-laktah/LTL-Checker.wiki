@@ -5,3 +5,7 @@
 - **the A next B next C rule** - LTL_A_nex_B_nex_C
 - **the four eyes principle** - LTL_Four_Eyes_Principle
 - **the activity is repeated by different people rule** - LTL_Attr_Val_Diff_Persons
+
+## LTL Rules - Combiners
+- **and** - AND
+- **or** - OR
