@@ -6,6 +6,6 @@
 - **the four eyes principle** - LTL_Four_Eyes_Principle
 - **the activity is repeated by different people rule** - LTL_Attr_Val_Diff_Persons
 
-## LTL Rules - Combiners
+## LTL Combiners
 - **and** - LTL_And
 - **or** - LTL_Or
