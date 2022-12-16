@@ -9,3 +9,7 @@
 ## LTL Combiners
 - **and** - LTL_And
 - **or** - LTL_Or
+
+## LTL Brackets
+- **(** - LTL_LB
+- **)** - LTL_RB
